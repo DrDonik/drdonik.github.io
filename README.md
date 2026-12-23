@@ -17,7 +17,8 @@ Die App-Icons liegen als Data-URI in der Datei, damit die Seite eine einzelne
 Datei bleibt und nicht bricht, wenn ein Projekt seine Icon-Datei umbenennt. Der
 Preis dafür: Ändert eine App ihr Icon, zeigt die Startseite das alte, bis es
 hier ersetzt wird. Quelle ist jeweils das `apple-touch-icon` der App, auf
-96 × 96 skaliert und für die Anzeige mit 48 × 48 gedacht.
+96 × 96 skaliert und für die Anzeige mit 48 × 48 gedacht. Die Lernreisen haben
+kein eigenes Icon, ihre Kachel zeigt das der Waldreise.
 
 `.nojekyll` schaltet den Jekyll-Build ab. Die Datei liegt hier, damit
 GitHub Pages den Inhalt unverändert ausliefert und keine Namenskonventionen
@@ -33,7 +34,7 @@ Ziel ist WCAG 2.2 AA, wie in den anderen Repos.
   liegen bei 1.3:1 und 1.5:1 und trennen nur Flächen, sie markieren keine
   Bedienelemente.
 - Die App-Icons sind dekorativ (`alt=""`), der Titel daneben nennt die App.
-- Die vier gleich lautenden `Quellcode`-Links tragen den App-Namen in einem
+- Die gleich lautenden `Quellcode`-Links tragen den App-Namen in einem
   `sr-only`-Span, damit sie sich in der Linkliste unterscheiden.
 - `prefers-reduced-motion` schaltet die Hover-Bewegung der Karten ab.
 
